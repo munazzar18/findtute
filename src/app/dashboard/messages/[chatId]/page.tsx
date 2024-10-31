@@ -20,24 +20,6 @@ interface Messages {
   }
 }
 
-export const getChats = async (chatId: string) => {
-  const url = process.env.NEXT_PUBLIC_API_URL as string
-  const token = cookies().get('access_token')?.value
-
-  try {
-    const response = await fetch(`${url}chat/${chatId}/messages`, {
-      headers: {
-        Authorization: `Bearer ${token}`,
-      },
-    })
-    const data = await response.json()
-    return data
-  } catch (error) {
-    console.log(error)
-    return null
-  }
-}
-
 const MessageWithUser = async ({
   params,
   searchParams,
@@ -54,8 +36,6 @@ const MessageWithUser = async ({
   const { applicationId } = searchParams
 
   const { roomId } = searchParams
-
-  const chatData: Messages = await getChats(chatId)
 
   return (
     <div>
