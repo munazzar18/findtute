@@ -11,7 +11,7 @@ const StudentApplyBtn = ({ appId }: { appId: string }) => {
     formData.append('applicationId', appId)
 
     const response = await StudentApplyAction(appId)
-    console.log(response)
+
     if (response.statusCode === 200) {
       toast.success(response.message)
     } else {
@@ -23,7 +23,7 @@ const StudentApplyBtn = ({ appId }: { appId: string }) => {
     <div>
       <form onSubmit={handleSubmit}>
         <button type="submit" className="btn btn-primary w-full">
-          Apply
+          Start Discussion
         </button>
       </form>
     </div>
