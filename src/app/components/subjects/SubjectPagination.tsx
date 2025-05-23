@@ -17,7 +17,7 @@ const SubjectPagination = ({ pageData }: { pageData: PageProps }) => {
   const handlePageChange = (page: number) => {
     if (page >= 1 && page <= lastPage) {
       // Navigate to the selected page using Next.js router
-      router.push(`/admin/grades?page=${page}`)
+      router.push(`/admin/subjects?page=${page}`)
     }
   }
 
