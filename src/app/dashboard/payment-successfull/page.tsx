@@ -3,9 +3,41 @@ import Link from 'next/link'
 import { InquirePaymentStatus } from '../payment-request/actions/_action'
 import Loader from '@/app/components/Loader'
 
-const PaymentResult = async ({ transactionId }: { transactionId: string }) => {
-  const res = await InquirePaymentStatus(transactionId)
-  console.log(res)
+const PaymentResult = async ({ transactionId }: { transactionId?: string }) => {
+  const res = transactionId
+    ? await InquirePaymentStatus(transactionId)
+    : { status: false, message: 'Missing transaction reference' }
+
+  // Only claim success when the server has confirmed the payment with the gateway.
+  if (!res || res.status !== true) {
+    return (
+      <div className="w-full max-w-4xl p-12 mx-4 text-center bg-white shadow-lg rounded-md">
+        <h1 className="mb-6 text-3xl font-extrabold text-amber-600">
+          We could not confirm your payment yet
+        </h1>
+        <p className="mb-4 text-lg text-gray-700">{res?.message}</p>
+        <p className="mb-8 text-lg text-gray-700">
+          If money was deducted from your account, please contact us with your
+          transaction reference{transactionId ? `: ${transactionId}` : ''} and we
+          will activate your listing.
+        </p>
+        <Link
+          href="mailto:info@findtute.com"
+          className="inline-block mt-2 text-xl font-medium text-blue-600 hover:text-blue-800"
+        >
+          info@findtute.com
+        </Link>
+        <div className="mt-12">
+          <Link
+            href="/dashboard"
+            className="inline-block px-5 py-3 text-lg font-semibold text-white bg-green-400 rounded-sm hover:bg-green-600"
+          >
+            Return to Dashboard
+          </Link>
+        </div>
+      </div>
+    )
+  }
 
   return (
     <div className="w-full max-w-4xl p-12 mx-4 text-center transition-all transform bg-white shadow-lg rounded-md hover:shadow-xl">
@@ -69,9 +101,13 @@ const PaymentResult = async ({ transactionId }: { transactionId: string }) => {
 const PaymentSuccess = ({
   searchParams,
 }: {
-  searchParams: { customerTransactionId: string }
+  searchParams: Record<string, string | string[] | undefined>
 }) => {
-  const transactionId = searchParams.customerTransactionId
+  // The redirect URL we send to Swich uses "customerTransactionid"; accept either casing,
+  // and the first value if the parameter is repeated.
+  const raw =
+    searchParams.customerTransactionId ?? searchParams.customerTransactionid
+  const transactionId = Array.isArray(raw) ? raw[0] : raw
 
   return (
     <div className="flex items-center justify-center min-h-screen">

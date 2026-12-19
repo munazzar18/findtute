@@ -2,6 +2,7 @@
 import React, { useState } from 'react'
 import { GetLandingurl } from '../lib/getLandingurl'
 import Loader from './Loader'
+import toast from 'react-hot-toast'
 
 const LandingGUI = ({
   btnClass,
@@ -23,7 +24,11 @@ const LandingGUI = ({
     formData.append('description', description)
     formData.append('package', ApplicationPackage)
     const res = await GetLandingurl(formData)
-    window.location.href = res.data
+    if (res?.status && typeof res.data === 'string') {
+      window.location.href = res.data
+    } else {
+      toast.error(res?.message || 'Could not start the payment. Please try again.')
+    }
     setLoading(false)
   }
 

@@ -11,16 +11,20 @@ interface User {
 
 const url = process.env.NEXT_PUBLIC_API_URL as string
 
-const token = cookies().get('access_token')?.value
-const userCookies = cookies().get('user')
-let user: User | null = null
-
-try {
-    if (userCookies && userCookies.value) {
-        user = JSON.parse(userCookies.value)
+// Read the caller's cookies per request. Reading them at module level would cache the
+// first visitor's token and user and reuse them for everyone else.
+const getAuth = () => {
+    const token = cookies().get('access_token')?.value
+    const userCookies = cookies().get('user')
+    let user: User | null = null
+    try {
+        if (userCookies && userCookies.value) {
+            user = JSON.parse(userCookies.value)
+        }
+    } catch (error) {
+        console.error('Error parsing user cookie:', error)
     }
-} catch (error) {
-    console.error('Error parsing user cookie:', error)
+    return { token, user }
 }
 
 export const GetGrades = async () => {
@@ -78,9 +82,13 @@ export const GetCity = async (countryCode: string, stateCode: string) => {
 }
 
 export const UploadProfileImageAction = async (formData: FormData) => {
+    const { token } = getAuth()
     try {
         const res = await fetch(`${url}user/upload`, {
             method: 'POST',
+            headers: {
+                Authorization: `Bearer ${token}`
+            },
             body: formData,
         })
         const data = await res.json()
@@ -91,6 +99,7 @@ export const UploadProfileImageAction = async (formData: FormData) => {
 }
 
 export const GetProfileByIdAction = async () => {
+    const { token, user } = getAuth()
     const res = await fetch(`${url}user/id/${user?.id}`, {
         cache: 'no-cache',
         headers: {
@@ -104,6 +113,7 @@ export const GetProfileByIdAction = async () => {
 
 
 export const UpdateProfileAction = async (formData: FormData) => {
+    const { token, user } = getAuth()
     const first_name = formData.get('first_name')
     const last_name = formData.get('last_name')
     const cnic = formData.get('cnic')
