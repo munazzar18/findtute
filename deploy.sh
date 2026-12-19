@@ -7,11 +7,13 @@ cd ~/findtute || { echo "Failed to change directory"; exit 1; }
 
 # Pull the latest changes from Git
 echo "Pulling latest changes from Git..."
-git pull origin master || { echo "Git pull failed"; exit 1; }
+git pull --ff-only origin master || { echo "Git pull failed (local changes on the server?)"; exit 1; }
 
 # Install dependencies
 echo "Installing dependencies..."
-npm install || { echo "NPM install failed"; exit 1; }
+# npm ci installs exactly what package-lock.json says and never rewrites it,
+# so the next git pull is not blocked by local changes.
+npm ci || { echo "npm ci failed"; exit 1; }
 
 # Build the Next.js app
 echo "Building the Next.js app..."

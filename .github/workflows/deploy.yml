@@ -1,0 +1,35 @@
+name: Build
+
+# Build check only. Deploy on the server with ./deploy.sh.
+#
+# The previous "Deploy to EC2" step was removed: it ran on the server, deleted .next and
+# public, then tried to scp from paths that only exist on the GitHub runner (leaving the
+# site without a build), and passed the private key's contents on the command line.
+# It never ran only because the retired upload-artifact@v3 step failed first.
+
+on:
+  push:
+    branches:
+      - master
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      # npm ci installs exactly what package-lock.json says.
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build Next.js app
+        run: npm run build
