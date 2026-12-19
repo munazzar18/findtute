@@ -9,7 +9,7 @@ const Footer = () => {
         <div className="grid lg:grid-cols-[370px_auto_auto] sm:grid-cols-2 grid-cols-1 justify-between gap-7.5">
           <div className="wow fadeInUp" data-wow-delay=".3s">
             <a href="#" className="flex items-center gap-1">
-              <img src="/logo_small.png" alt="img" />
+              <img loading="lazy" decoding="async" src="/logo_small.png" alt="img" />
               <span className="font-bold text-3xl ">Find Tute</span>
             </a>
             <p className="pt-4">

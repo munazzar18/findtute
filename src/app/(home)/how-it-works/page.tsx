@@ -35,17 +35,17 @@ const Blog = () => {
               </div>
               <div className="relative">
                 <img
-                  src="assets/images/shapes/bread-cat.png"
+                  src="/assets/images/shapes/bread-cat.png"
                   alt="cat-img"
                   className="absolute bottom-5 -left-[30px] animate-up-down"
                 />
                 <img
-                  src="assets/images/shapes/bread-thumb.png"
+                  src="/assets/images/shapes/bread-thumb.png"
                   alt="thumb-img"
                   className="sm:max-h-full max-h-60"
                 />
                 <img
-                  src="assets/images/shapes/bread-child.png"
+                  src="/assets/images/shapes/bread-child.png"
                   alt="child-img"
                   className="absolute bottom-0 right-0 animate-left-right"
                 />
@@ -63,7 +63,7 @@ const Blog = () => {
                 className="shadow-4xl bg-background rounded-[10px] group wow fadeInUp"
                 data-wow-delay="0.2s"
               >
-                <img src="/underconstruction.jpg" alt="blog-img-1" />
+                <img loading="lazy" decoding="async" src="/underconstruction.jpg" alt="blog-img-1" />
                 <div className="pt-7.5 pb-10 lg:px-10 px-5">
                   <h4>
                     <a
@@ -107,7 +107,7 @@ const Blog = () => {
               </div>
               <div className="relative">
                 <img
-                  src="assets/images/newsletter/stay-thumb.png"
+                  src="/assets/images/newsletter/stay-thumb.png"
                   alt="tree-img"
                 />
               </div>
@@ -115,7 +115,7 @@ const Blog = () => {
           </div>
           <div className="absolute left-0 bottom-0 z-[-1]">
             <img
-              src="assets/images/newsletter/stay-shape.png"
+              src="/assets/images/newsletter/stay-shape.png"
               alt="stay-shape"
             />
           </div>

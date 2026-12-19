@@ -85,7 +85,7 @@ export default function page() {
                 alt="shap-2"
                 className="w-7.5 h-12.5 relative top-9"
               />
-              <img src="/assets/images/shapes/shap.png" alt="shap-1" />
+              <img loading="lazy" decoding="async" src="/assets/images/shapes/shap.png" alt="shap-1" />
               <img
                 src="/assets/images/shapes/shap.png"
                 alt="shap-2"
@@ -127,13 +127,13 @@ export default function page() {
         </div>
         <div className="lg:block hidden">
           <div className="absolute left-0 top-[60px] animate-left-right-2">
-            <img src="/assets/images/banner/left-circle-1.png" alt="img" />
+            <img loading="lazy" decoding="async" src="/assets/images/banner/left-circle-1.png" alt="img" />
           </div>
           <div className="absolute left-[37px] top-[186px] animate-left-right-2">
-            <img src="/assets/images/banner/left-circle-2.png" alt="img" />
+            <img loading="lazy" decoding="async" src="/assets/images/banner/left-circle-2.png" alt="img" />
           </div>
           <div className="absolute right-0 bottom-[165px] animate-up-down">
-            <img src="/assets/images/banner/right-circle.png" alt="img" />
+            <img loading="lazy" decoding="async" src="/assets/images/banner/right-circle.png" alt="img" />
           </div>
         </div>
       </section>

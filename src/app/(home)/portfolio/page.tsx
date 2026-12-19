@@ -18,9 +18,9 @@ const Portfolio = () => {
                         </ul>
                     </div>
                     <div className="relative">
-                        <img src="assets/images/shapes/bread-cat.png" alt="cat-img" className="absolute bottom-5 -left-[30px] animate-up-down" />
-                        <img src="assets/images/shapes/bread-thumb.png" alt="thumb-img" className="sm:max-h-full max-h-60" />
-                        <img src="assets/images/shapes/bread-child.png" alt="child-img" className="absolute bottom-0 right-0 animate-left-right" />
+                        <img loading="lazy" decoding="async" src="/assets/images/shapes/bread-cat.png" alt="cat-img" className="absolute bottom-5 -left-[30px] animate-up-down" />
+                        <img loading="lazy" decoding="async" src="/assets/images/shapes/bread-thumb.png" alt="thumb-img" className="sm:max-h-full max-h-60" />
+                        <img loading="lazy" decoding="async" src="/assets/images/shapes/bread-child.png" alt="child-img" className="absolute bottom-0 right-0 animate-left-right" />
                     </div>
                     
                 </div>
@@ -47,7 +47,7 @@ const Portfolio = () => {
                     <div data-target="education" className="grid lg:gap-7.5 gap-4 grid-cols-12 grid-rows-[277px] relative top-0 left-0 transition-all duration-500 translate-y-0 target-card">
                      
                         <div className="sm:col-start-1 md:col-end-5 sm:col-end-7 col-span-full sm:row-span-2 relative group/card">
-                            <img src="assets/images/portfolio/portfolio-1.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
+                            <img loading="lazy" decoding="async" src="/assets/images/portfolio/portfolio-1.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
                             <div className="px-7.5 absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 h-[calc(100%-60px)] w-[calc(100%-60px)] opacity-0 invisible group-hover/card:visible group-hover/card:opacity-80 transition-all duration-500 bg-primary rounded-[10px] flex flex-col items-center justify-center">
                                 <h5 className="text-center"><a href="#" className="text-cream-foreground text-2xl font-medium">Exploring Minds Elementary  Best School</a></h5>
                                 <p className="text-cream-foreground">Dreamland Elementary</p>
@@ -58,7 +58,7 @@ const Portfolio = () => {
                         </div>
 
                         <div className="md:col-start-5 md:col-end-10 sm:col-start-7 sm:col-end-13 col-span-full relative group/card">
-                            <img src="assets/images/portfolio/portfolio-2.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
+                            <img loading="lazy" decoding="async" src="/assets/images/portfolio/portfolio-2.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
                             <div className="px-7.5 absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 h-[calc(100%-60px)] w-[calc(100%-60px)] opacity-0 invisible group-hover/card:visible group-hover/card:opacity-80 transition-all duration-500 bg-primary rounded-[10px] flex flex-col items-center justify-center">
                                 <h5 className="text-center"><a href="#" className="text-cream-foreground text-2xl font-medium">Exploring Minds Elementary  Best School</a></h5>
                                 <p className="text-cream-foreground">Dreamland Elementary</p>
@@ -69,7 +69,7 @@ const Portfolio = () => {
                         </div>
                         
                         <div className="md:col-start-10 sm:col-start-7 sm:col-end-13 col-span-full relative group/card">
-                            <img src="assets/images/portfolio/portfolio-3.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
+                            <img loading="lazy" decoding="async" src="/assets/images/portfolio/portfolio-3.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
                             <div className="px-7.5 absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 h-[calc(100%-60px)] w-[calc(100%-60px)] opacity-0 invisible group-hover/card:visible group-hover/card:opacity-80 transition-all duration-500 bg-primary rounded-[10px] flex flex-col items-center justify-center">
                                 <h5 className="text-center"><a href="#" className="text-cream-foreground text-2xl font-medium">Exploring Minds Elementary  Best School</a></h5>
                                 <p className="text-cream-foreground">Dreamland Elementary</p>
@@ -80,7 +80,7 @@ const Portfolio = () => {
                         </div>
                         
                         <div className="md:col-start-5 md:col-end-9 sm:col-start-1 sm:col-end-7 col-span-full relative group/card">
-                            <img src="assets/images/portfolio/portfolio-5.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
+                            <img loading="lazy" decoding="async" src="/assets/images/portfolio/portfolio-5.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
                             <div className="px-7.5 absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 h-[calc(100%-60px)] w-[calc(100%-60px)] opacity-0 invisible group-hover/card:visible group-hover/card:opacity-80 transition-all duration-500 bg-primary rounded-[10px] flex flex-col items-center justify-center">
                                 <h5 className="text-center"><a href="#" className="text-cream-foreground text-2xl font-medium">Exploring Minds Elementary  Best School</a></h5>
                                 <p className="text-cream-foreground">Dreamland Elementary</p>
@@ -90,7 +90,7 @@ const Portfolio = () => {
                             </div>
                         </div>
                         <div className="md:col-start-9 sm:col-span-6 sm:col-end-13 col-span-full relative group/card">
-                            <img src="assets/images/portfolio/portfolio-6.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
+                            <img loading="lazy" decoding="async" src="/assets/images/portfolio/portfolio-6.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
                             <div className="px-7.5 absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 h-[calc(100%-60px)] w-[calc(100%-60px)] opacity-0 invisible group-hover/card:visible group-hover/card:opacity-80 transition-all duration-500 bg-primary rounded-[10px] flex flex-col items-center justify-center">
                                 <h5 className="text-center"><a href="#" className="text-cream-foreground text-2xl font-medium">Exploring Minds Elementary  Best School</a></h5>
                                 <p className="text-cream-foreground">Dreamland Elementary</p>
@@ -105,7 +105,7 @@ const Portfolio = () => {
                     <div data-target="school" className="grid lg:gap-7.5 gap-4 grid-cols-12 sm:grid-rows-[453px] absolute top-0 left-0 transition-all duration-500 translate-y-10 invisible opacity-0 target-card">
                         
                         <div className="sm:col-start-1 sm:col-end-8 col-span-full relative group/card max-h-[453px]">
-                            <img src="assets/images/portfolio/portfolio-1.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
+                            <img loading="lazy" decoding="async" src="/assets/images/portfolio/portfolio-1.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
                             <div className="px-7.5 absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 h-[calc(100%-60px)] w-[calc(100%-60px)] opacity-0 invisible group-hover/card:visible group-hover/card:opacity-80 transition-all duration-500 bg-primary rounded-[10px] flex flex-col items-center justify-center">
                                 <h5 className="text-center"><a href="#" className="text-cream-foreground text-2xl font-medium">Exploring Minds Elementary  Best School</a></h5>
                                 <p className="text-cream-foreground">Dreamland Elementary</p>
@@ -116,7 +116,7 @@ const Portfolio = () => {
                         </div>
                         
                         <div className="sm:col-start-8 sm:col-end-13 col-span-full relative group/card max-h-[453px]">
-                            <img src="assets/images/portfolio/portfolio-2.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
+                            <img loading="lazy" decoding="async" src="/assets/images/portfolio/portfolio-2.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
                             <div className="px-7.5 absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 h-[calc(100%-60px)] w-[calc(100%-60px)] opacity-0 invisible group-hover/card:visible group-hover/card:opacity-80 transition-all duration-500 bg-primary rounded-[10px] flex flex-col items-center justify-center">
                                 <h5 className="text-center"><a href="#" className="text-cream-foreground text-2xl font-medium">Exploring Minds Elementary  Best School</a></h5>
                                 <p className="text-cream-foreground">Dreamland Elementary</p>
@@ -127,7 +127,7 @@ const Portfolio = () => {
                         </div>
                         
                         <div className="sm:col-start-1 sm:col-end-7 col-span-full relative group/card max-h-[453px]">
-                            <img src="assets/images/portfolio/portfolio-3.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
+                            <img loading="lazy" decoding="async" src="/assets/images/portfolio/portfolio-3.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
                             <div className="px-7.5 absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 h-[calc(100%-60px)] w-[calc(100%-60px)] opacity-0 invisible group-hover/card:visible group-hover/card:opacity-80 transition-all duration-500 bg-primary rounded-[10px] flex flex-col items-center justify-center">
                                 <h5 className="text-center"><a href="#" className="text-cream-foreground text-2xl font-medium">Exploring Minds Elementary  Best School</a></h5>
                                 <p className="text-cream-foreground">Dreamland Elementary</p>
@@ -138,7 +138,7 @@ const Portfolio = () => {
                         </div>
                         
                         <div className="sm:col-start-7 sm:col-end-13 col-span-full relative group/card max-h-[453px]">
-                            <img src="assets/images/portfolio/portfolio-5.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
+                            <img loading="lazy" decoding="async" src="/assets/images/portfolio/portfolio-5.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
                             <div className="px-7.5 absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 h-[calc(100%-60px)] w-[calc(100%-60px)] opacity-0 invisible group-hover/card:visible group-hover/card:opacity-80 transition-all duration-500 bg-primary rounded-[10px] flex flex-col items-center justify-center">
                                 <h5 className="text-center"><a href="#" className="text-cream-foreground text-2xl font-medium">Exploring Minds Elementary  Best School</a></h5>
                                 <p className="text-cream-foreground">Dreamland Elementary</p>
@@ -154,7 +154,7 @@ const Portfolio = () => {
                     <div data-target="learn" className="grid lg:gap-7.5 gap-4 grid-cols-12 sm:grid-rows-[453px] absolute top-0 left-0 transition-all duration-500 translate-y-10 invisible opacity-0 target-card">
                         
                         <div className="sm:col-start-1 sm:col-end-7 col-span-full relative group/card max-h-[453px]">
-                            <img src="assets/images/portfolio/portfolio-3.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
+                            <img loading="lazy" decoding="async" src="/assets/images/portfolio/portfolio-3.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
                             <div className="px-7.5 absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 h-[calc(100%-60px)] w-[calc(100%-60px)] opacity-0 invisible group-hover/card:visible group-hover/card:opacity-80 transition-all duration-500 bg-primary rounded-[10px] flex flex-col items-center justify-center">
                                 <h5 className="text-center"><a href="#" className="text-cream-foreground text-2xl font-medium">Exploring Minds Elementary  Best School</a></h5>
                                 <p className="text-cream-foreground">Dreamland Elementary</p>
@@ -165,7 +165,7 @@ const Portfolio = () => {
                         </div>
                         
                         <div className="sm:col-start-7 sm:col-end-13 col-span-full relative group/card max-h-[453px]">
-                            <img src="assets/images/portfolio/portfolio-5.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
+                            <img loading="lazy" decoding="async" src="/assets/images/portfolio/portfolio-5.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
                             <div className="px-7.5 absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 h-[calc(100%-60px)] w-[calc(100%-60px)] opacity-0 invisible group-hover/card:visible group-hover/card:opacity-80 transition-all duration-500 bg-primary rounded-[10px] flex flex-col items-center justify-center">
                                 <h5 className="text-center"><a href="#" className="text-cream-foreground text-2xl font-medium">Exploring Minds Elementary  Best School</a></h5>
                                 <p className="text-cream-foreground">Dreamland Elementary</p>
@@ -179,7 +179,7 @@ const Portfolio = () => {
                     
                     <div data-target="child" className="grid lg:gap-7.5 gap-4 grid-cols-12 sm:grid-rows-[453px] absolute top-0 left-0 transition-all duration-500 translate-y-10 invisible opacity-0 target-card">
                         <div className="sm:col-start-1 sm:col-end-8 col-span-full relative group/card max-h-[453px]">
-                            <img src="assets/images/portfolio/portfolio-1.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
+                            <img loading="lazy" decoding="async" src="/assets/images/portfolio/portfolio-1.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
                             <div className="px-7.5 absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 h-[calc(100%-60px)] w-[calc(100%-60px)] opacity-0 invisible group-hover/card:visible group-hover/card:opacity-80 transition-all duration-500 bg-primary rounded-[10px] flex flex-col items-center justify-center">
                                 <h5 className="text-center"><a href="#" className="text-cream-foreground text-2xl font-medium">Exploring Minds Elementary  Best School</a></h5>
                                 <p className="text-cream-foreground">Dreamland Elementary</p>
@@ -189,7 +189,7 @@ const Portfolio = () => {
                             </div>
                         </div>
                         <div className="sm:col-start-8 sm:col-end-13 col-span-full relative group/card max-h-[453px]">
-                            <img src="assets/images/portfolio/portfolio-2.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
+                            <img loading="lazy" decoding="async" src="/assets/images/portfolio/portfolio-2.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
                             <div className="px-7.5 absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 h-[calc(100%-60px)] w-[calc(100%-60px)] opacity-0 invisible group-hover/card:visible group-hover/card:opacity-80 transition-all duration-500 bg-primary rounded-[10px] flex flex-col items-center justify-center">
                                 <h5 className="text-center"><a href="#" className="text-cream-foreground text-2xl font-medium">Exploring Minds Elementary  Best School</a></h5>
                                 <p className="text-cream-foreground">Dreamland Elementary</p>
@@ -203,7 +203,7 @@ const Portfolio = () => {
                     <div data-target="coaching" className="grid lg:gap-7.5 gap-4 grid-cols-12 grid-rows-[277px] absolute top-0 left-0 transition-all duration-500 translate-y-10 invisible opacity-0 target-card">
                        
                         <div className="sm:col-start-1 md:col-end-5 sm:col-end-7 col-span-full sm:row-span-2 relative group/card">
-                            <img src="assets/images/portfolio/portfolio-1.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
+                            <img loading="lazy" decoding="async" src="/assets/images/portfolio/portfolio-1.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
                             <div className="px-7.5 absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 h-[calc(100%-60px)] w-[calc(100%-60px)] opacity-0 invisible group-hover/card:visible group-hover/card:opacity-80 transition-all duration-500 bg-primary rounded-[10px] flex flex-col items-center justify-center">
                                 <h5 className="text-center"><a href="#" className="text-cream-foreground text-2xl font-medium">Exploring Minds Elementary  Best School</a></h5>
                                 <p className="text-cream-foreground">Dreamland Elementary</p>
@@ -214,7 +214,7 @@ const Portfolio = () => {
                         </div>
 
                         <div className="md:col-start-5 md:col-end-10 sm:col-start-7 sm:col-end-13 col-span-full relative group/card">
-                            <img src="assets/images/portfolio/portfolio-2.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
+                            <img loading="lazy" decoding="async" src="/assets/images/portfolio/portfolio-2.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
                             <div className="px-7.5 absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 h-[calc(100%-60px)] w-[calc(100%-60px)] opacity-0 invisible group-hover/card:visible group-hover/card:opacity-80 transition-all duration-500 bg-primary rounded-[10px] flex flex-col items-center justify-center">
                                 <h5 className="text-center"><a href="#" className="text-cream-foreground text-2xl font-medium">Exploring Minds Elementary  Best School</a></h5>
                                 <p className="text-cream-foreground">Dreamland Elementary</p>
@@ -225,7 +225,7 @@ const Portfolio = () => {
                         </div>
 
                         <div className="md:col-start-10 sm:col-start-7 sm:col-end-13 col-span-full relative group/card">
-                            <img src="assets/images/portfolio/portfolio-3.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
+                            <img loading="lazy" decoding="async" src="/assets/images/portfolio/portfolio-3.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
                             <div className="px-7.5 absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 h-[calc(100%-60px)] w-[calc(100%-60px)] opacity-0 invisible group-hover/card:visible group-hover/card:opacity-80 transition-all duration-500 bg-primary rounded-[10px] flex flex-col items-center justify-center">
                                 <h5 className="text-center"><a href="#" className="text-cream-foreground text-2xl font-medium">Exploring Minds Elementary  Best School</a></h5>
                                 <p className="text-cream-foreground">Dreamland Elementary</p>
@@ -236,7 +236,7 @@ const Portfolio = () => {
                         </div>
 
                         <div className="md:col-start-5 md:col-end-9 sm:col-start-1 sm:col-end-7 col-span-full relative group/card">
-                            <img src="assets/images/portfolio/portfolio-5.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
+                            <img loading="lazy" decoding="async" src="/assets/images/portfolio/portfolio-5.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
                             <div className="px-7.5 absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 h-[calc(100%-60px)] w-[calc(100%-60px)] opacity-0 invisible group-hover/card:visible group-hover/card:opacity-80 transition-all duration-500 bg-primary rounded-[10px] flex flex-col items-center justify-center">
                                 <h5 className="text-center"><a href="#" className="text-cream-foreground text-2xl font-medium">Exploring Minds Elementary  Best School</a></h5>
                                 <p className="text-cream-foreground">Dreamland Elementary</p>
@@ -247,7 +247,7 @@ const Portfolio = () => {
                         </div>
 
                         <div className="md:col-start-9 sm:col-span-6 sm:col-end-13 col-span-full relative group/card">
-                            <img src="assets/images/portfolio/portfolio-6.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
+                            <img loading="lazy" decoding="async" src="/assets/images/portfolio/portfolio-6.png" alt="img" className="w-full h-full max-h-[300px] sm:max-h-full object-cover rounded-[10px]" />
                             <div className="px-7.5 absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 h-[calc(100%-60px)] w-[calc(100%-60px)] opacity-0 invisible group-hover/card:visible group-hover/card:opacity-80 transition-all duration-500 bg-primary rounded-[10px] flex flex-col items-center justify-center">
                                 <h5 className="text-center"><a href="#" className="text-cream-foreground text-2xl font-medium">Exploring Minds Elementary  Best School</a></h5>
                                 <p className="text-cream-foreground">Dreamland Elementary</p>
@@ -270,7 +270,7 @@ const Portfolio = () => {
                 <div className="flex lg:flex-row flex-col lg:items-center justify-between gap-7.5">
                     <div className="max-w-[598px] w-full order-1 lg:order-0">
                         <div className="bg-[url('/assets/images/shapes/egg-shap.png')] bg-no-repeat bg-bottom bg-contain">
-                            <img src="assets/images/newsletter/student.png" alt="student-img" className="mx-auto" />
+                            <img loading="lazy" decoding="async" src="/assets/images/newsletter/student.png" alt="student-img" className="mx-auto" />
                         </div>
                     </div>
                     <div className="lg:max-w-[530px] order-0 lg:order-1">

@@ -77,7 +77,7 @@ const Contact = () => {
                   </div>
                   <div className="bg-primary px-5 py-[18px] rounded-[10px] flex items-center gap-5 mb-7.5 animate-left-right">
                     <div>
-                      <img src="/assets/images/contact/winner.svg" alt="img" />
+                      <img loading="lazy" decoding="async" src="/assets/images/contact/winner.svg" alt="img" />
                     </div>
                     <div>
                       <h4 className="text-[28px] font-bold text-cream-foreground leading-[148%] font-nunito">

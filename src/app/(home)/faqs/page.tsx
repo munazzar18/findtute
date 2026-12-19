@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import React from 'react';
 import { FaQuestionCircle, FaUserGraduate, FaChalkboardTeacher, FaBook, FaClock, FaLaptop, FaGraduationCap, FaDollarSign, FaGlobe } from 'react-icons/fa';
 
@@ -21,9 +22,9 @@ const Faqs = () => {
                         </ul>
                     </div>
                     <div className="relative">
-                        <img src="assets/images/shapes/bread-cat.png" alt="cat-img" className="absolute bottom-5 -left-[30px] animate-up-down" />
-                        <img src="assets/images/shapes/bread-thumb.png" alt="thumb-img" className="sm:max-h-full max-h-60" />
-                        <img src="assets/images/shapes/bread-child.png" alt="child-img" className="absolute bottom-0 right-0 animate-left-right" />
+                        <img loading="lazy" decoding="async" src="/assets/images/shapes/bread-cat.png" alt="cat-img" className="absolute bottom-5 -left-[30px] animate-up-down" />
+                        <img loading="lazy" decoding="async" src="/assets/images/shapes/bread-thumb.png" alt="thumb-img" className="sm:max-h-full max-h-60" />
+                        <img loading="lazy" decoding="async" src="/assets/images/shapes/bread-child.png" alt="child-img" className="absolute bottom-0 right-0 animate-left-right" />
                     </div>
                     
                 </div>
@@ -35,7 +36,7 @@ const Faqs = () => {
         <div className="container">
             <div className="grid lg:grid-cols-2 grid-cols-1 items-center gap-7.5">
                 <div className="max-w-[528px] lg:max-w-full mx-auto">
-                    <img src="assets/images/faq/banner-1.png" alt="child with laptop" />
+                    <Image src="/assets/images/faq/banner-1.png" alt="Child learning online with a laptop" width={642} height={673} sizes="(min-width: 1024px) 50vw, 528px" />
                 </div>
                 <div>
                     <div className="lg:max-w-[520px] pb-10">
@@ -187,12 +188,12 @@ const Faqs = () => {
                         </div>
                     </div>
                     <div className="relative">
-                        <img src="assets/images/newsletter/stay-thumb.png" alt="tree-img" />
+                        <img loading="lazy" decoding="async" src="/assets/images/newsletter/stay-thumb.png" alt="tree-img" />
                     </div>
                 </div>
             </div>
             <div className="absolute left-0 bottom-0 z-[-1]">
-                <img src="assets/images/newsletter/stay-shape.png" alt="stay-shape" />
+                <img loading="lazy" decoding="async" src="/assets/images/newsletter/stay-shape.png" alt="stay-shape" />
             </div>
         </div>
     </section>

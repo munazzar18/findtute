@@ -35,17 +35,17 @@ const Services = () => {
               </div>
               <div className="relative">
                 <img
-                  src="assets/images/shapes/bread-cat.png"
+                  src="/assets/images/shapes/bread-cat.png"
                   alt="cat-img"
                   className="absolute bottom-5 -left-[30px] animate-up-down"
                 />
                 <img
-                  src="assets/images/shapes/bread-thumb.png"
+                  src="/assets/images/shapes/bread-thumb.png"
                   alt="thumb-img"
                   className="sm:max-h-full max-h-60"
                 />
                 <img
-                  src="assets/images/shapes/bread-child.png"
+                  src="/assets/images/shapes/bread-child.png"
                   alt="child-img"
                   className="absolute bottom-0 right-0 animate-left-right"
                 />
@@ -252,7 +252,7 @@ const Services = () => {
               </div>
               <div className="relative">
                 <img
-                  src="assets/images/newsletter/stay-thumb.png"
+                  src="/assets/images/newsletter/stay-thumb.png"
                   alt="tree-img"
                 />
               </div>
@@ -260,7 +260,7 @@ const Services = () => {
           </div>
           <div className="absolute left-0 bottom-0 z-[-1]">
             <img
-              src="assets/images/newsletter/stay-shape.png"
+              src="/assets/images/newsletter/stay-shape.png"
               alt="stay-shape"
             />
           </div>

@@ -36,17 +36,17 @@ const Blogdetails = () => {
               </div>
               <div className="relative">
                 <img
-                  src="assets/images/shapes/bread-cat.png"
+                  src="/assets/images/shapes/bread-cat.png"
                   alt="cat-img"
                   className="absolute bottom-5 -left-[30px] animate-up-down"
                 />
                 <img
-                  src="assets/images/shapes/bread-thumb.png"
+                  src="/assets/images/shapes/bread-thumb.png"
                   alt="thumb-img"
                   className="sm:max-h-full max-h-60"
                 />
                 <img
-                  src="assets/images/shapes/bread-child.png"
+                  src="/assets/images/shapes/bread-child.png"
                   alt="child-img"
                   className="absolute bottom-0 right-0 animate-left-right"
                 />
@@ -62,7 +62,7 @@ const Blogdetails = () => {
             <div>
               <div className="wow fadeInUp" data-wow-delay=".2s">
                 <img
-                  src="assets/images/blog/blog-details-1.png"
+                  src="/assets/images/blog/blog-details-1.png"
                   alt="blog-details-1"
                 />
                 <div className="pt-7.5">
@@ -102,7 +102,7 @@ const Blogdetails = () => {
                 </div>
               </div>
               <blockquote className="shadow-3xl xl:px-15 px-8 xl:py-[38px] py-5 my-10 rounded-[10px]">
-                <img src="assets/images/blog/blog-qute.png" alt="blog-qute" />
+                <img loading="lazy" decoding="async" src="/assets/images/blog/blog-qute.png" alt="blog-qute" />
                 <i className="fa-solid fa-quote-right text-green-foreground text-5xl"></i>
                 <p className="mt-5">
                   Lorem Ipsum is simply dummy text of the printing and type
@@ -118,13 +118,13 @@ const Blogdetails = () => {
                 <div className="flex justify-between gap-7.5">
                   <div>
                     <img
-                      src="assets/images/blog/blog-details-2.png"
+                      src="/assets/images/blog/blog-details-2.png"
                       alt="blog-details-2"
                     />
                   </div>
                   <div>
                     <img
-                      src="assets/images/blog/blog-details-3.png"
+                      src="/assets/images/blog/blog-details-3.png"
                       alt="blog-details-3"
                     />
                   </div>
@@ -325,7 +325,7 @@ const Blogdetails = () => {
                 className="bg-background shadow-3xl xl:p-10 p-5 rounded-md wow fadeInUp"
                 data-wow-delay=".4s"
               >
-                <img src="assets/images/blog/user.png" alt="user img" />
+                <img loading="lazy" decoding="async" src="/assets/images/blog/user.png" alt="user img" />
                 <div className="pt-5">
                   <h4 className="lg:text-2xl text-xl font-semibold lg:leading-[140%]">
                     Nafiz Bhuiyan
@@ -584,7 +584,7 @@ const Blogdetails = () => {
               </div>
               <div className="relative">
                 <img
-                  src="assets/images/newsletter/stay-thumb.png"
+                  src="/assets/images/newsletter/stay-thumb.png"
                   alt="tree-img"
                 />
               </div>
@@ -592,7 +592,7 @@ const Blogdetails = () => {
           </div>
           <div className="absolute left-0 bottom-0 z-[-1]">
             <img
-              src="assets/images/newsletter/stay-shape.png"
+              src="/assets/images/newsletter/stay-shape.png"
               alt="stay-shape"
             />
           </div>

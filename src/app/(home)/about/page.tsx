@@ -1,5 +1,4 @@
 import React from 'react'
-import { NextSeo } from 'next-seo'
 import {
   FaStar,
   FaChalkboardTeacher,
@@ -41,17 +40,17 @@ const About = () => {
               </div>
               <div className="relative">
                 <img
-                  src="assets/images/shapes/bread-cat.png"
+                  src="/assets/images/shapes/bread-cat.png"
                   alt="cat-img"
                   className="absolute bottom-5 -left-[30px] animate-up-down"
                 />
                 <img
-                  src="assets/images/shapes/bread-thumb.png"
+                  src="/assets/images/shapes/bread-thumb.png"
                   alt="thumb-img"
                   className="sm:max-h-full max-h-60"
                 />
                 <img
-                  src="assets/images/shapes/bread-child.png"
+                  src="/assets/images/shapes/bread-child.png"
                   alt="child-img"
                   className="absolute bottom-0 right-0 animate-left-right"
                 />
@@ -68,11 +67,11 @@ const About = () => {
               <div className="flex sm:flex-row flex-col sm:items-end gap-6">
                 <div className="relative wow fadeInUp" data-wow-delay="1200">
                   <div className=" ">
-                    <img src="assets/images/about/shap-1.png" alt="shap" />
+                    <img loading="lazy" decoding="async" src="/assets/images/about/shap-1.png" alt="shap" />
                   </div>
                   <div className="ml-9">
                     <img
-                      src="assets/images/about/about-1.png"
+                      src="/assets/images/about/about-1.png"
                       alt="about-bg"
                       className="w-full"
                     />
@@ -80,7 +79,7 @@ const About = () => {
                   <div className="absolute -bottom-12.5 left-0 bg-primary rounded-[10px] py-4 px-[22px] flex items-center gap-3">
                     <div className="bg-background w-11 h-11 rounded-full flex justify-center items-center">
                       <img
-                        src="assets/images/about/customer.png"
+                        src="/assets/images/about/customer.png"
                         alt="customer"
                       />
                     </div>
@@ -96,7 +95,7 @@ const About = () => {
                 <div className="flex sm:flex-col gap-8 pt-15 sm:pt-0">
                   <div className="bg-warm max-w-[212px] rounded-[11px] px-5 pt-[22px] pb-6 flex flex-col items-center justify-center text-center">
                     <img
-                      src="assets/images/about/icreement.png"
+                      src="/assets/images/about/icreement.png"
                       alt="icreement"
                     />
                     <h6 className="text-xl font-bold mt-2.5">Academy</h6>
@@ -175,7 +174,7 @@ const About = () => {
                         <div className="flex justify-between items-center relative z-10 lg:pb-7.5 pb-5">
                           <div className="flex items-center gap-5">
                             <img
-                              src="assets/images/testimonial/user-1.png"
+                              src="/assets/images/testimonial/user-1.png"
                               alt="bg-img"
                             />
                             <div>
@@ -187,7 +186,7 @@ const About = () => {
                           </div>
                           <div className="absolute right-0 z-[-1]">
                             <img
-                              src="assets/images/testimonial/quotation.png"
+                              src="/assets/images/testimonial/quotation.png"
                               alt="quotation"
                               className="lg:w-auto w-9"
                             />
@@ -225,7 +224,7 @@ const About = () => {
                         <div className="flex justify-between items-center relative z-10 lg:pb-7.5 pb-5">
                           <div className="flex items-center gap-5">
                             <img
-                              src="assets/images/testimonial/user-1.png"
+                              src="/assets/images/testimonial/user-1.png"
                               alt="bg-img"
                             />
                             <div>
@@ -237,7 +236,7 @@ const About = () => {
                           </div>
                           <div className="absolute right-0 z-[-1]">
                             <img
-                              src="assets/images/testimonial/quotation.png"
+                              src="/assets/images/testimonial/quotation.png"
                               alt="quotation"
                               className="lg:w-auto w-9"
                             />
@@ -275,7 +274,7 @@ const About = () => {
                         <div className="flex justify-between items-center relative z-10 lg:pb-7.5 pb-5">
                           <div className="flex items-center gap-5">
                             <img
-                              src="assets/images/testimonial/user-1.png"
+                              src="/assets/images/testimonial/user-1.png"
                               alt="bg-img"
                             />
                             <div>
@@ -287,7 +286,7 @@ const About = () => {
                           </div>
                           <div className="absolute right-0 z-[-1]">
                             <img
-                              src="assets/images/testimonial/quotation.png"
+                              src="/assets/images/testimonial/quotation.png"
                               alt="quotation"
                               className="lg:w-auto w-9"
                             />
@@ -411,7 +410,7 @@ const About = () => {
               </div>
               <div className="relative">
                 <img
-                  src="assets/images/newsletter/stay-thumb.png"
+                  src="/assets/images/newsletter/stay-thumb.png"
                   alt="tree-img"
                 />
               </div>
@@ -419,7 +418,7 @@ const About = () => {
           </div>
           <div className="absolute left-0 bottom-0 z-[-1]">
             <img
-              src="assets/images/newsletter/stay-shape.png"
+              src="/assets/images/newsletter/stay-shape.png"
               alt="stay-shape"
             />
           </div>
