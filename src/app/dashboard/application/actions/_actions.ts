@@ -11,7 +11,7 @@ export const StudentApplyAction = async (formData: FormData) => {
 
     if (!applicationId) return
 
-    const token = cookies().get('access_token')?.value
+    const token = (await cookies()).get('access_token')?.value
     try {
         const res = await fetch(`${url}accepted-application/create`, {
             method: 'POST',
@@ -32,7 +32,7 @@ export const StudentApplyAction = async (formData: FormData) => {
 
 
 export const StudentCancelAction = async (formData: FormData) => {
-    const token = cookies().get('access_token')?.value
+    const token = (await cookies()).get('access_token')?.value
 
     const applicationId = formData.get('applicationId')
     if (!applicationId) return
@@ -59,7 +59,7 @@ export const StudentCancelAction = async (formData: FormData) => {
 
 export const getRoomsFromChatId = async (chatId: string) => {
     const url = process.env.NEXT_PUBLIC_API_URL as string
-    const token = cookies().get('access_token')?.value
+    const token = (await cookies()).get('access_token')?.value
 
     try {
         const res = await fetch(`${url}chat/rooms/${chatId}`, {

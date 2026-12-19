@@ -1,49 +1,20 @@
-import Head from 'next/head'
 import Link from 'next/link'
+import Image from 'next/image'
 import React from 'react'
 import { FaAngleRight, FaEnvelope, FaPhone } from 'react-icons/fa'
 
 const Contact = () => {
   return (
     <>
-      <Head>
-        <link rel="canonical" href="https://www.findtute.com/contact" />
-        <title>Contact Us | Best Online Teachers</title>
-        <meta
-          name="description"
-          content="Get in touch with us for inquiries about online teaching and tutoring services."
-        />
-        <meta
-          name="keywords"
-          content="Contact Us, Online Tutors, Inquiry, Education Support"
-        />
-        <meta property="og:title" content="Contact Us | Best Online Teachers" />
-        <meta
-          property="og:description"
-          content="Reach out to us for more information about our online teaching services."
-        />
-        <meta property="og:image" content="https://i.imgur.com/WbQnbas.png" />
-        <meta property="og:url" content="https://findtute.com/contact" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta
-          name="twitter:title"
-          content="Contact Us | Best Online Teachers"
-        />
-        <meta
-          name="twitter:description"
-          content="Contact us for all your online teaching needs."
-        />
-        <meta name="twitter:image" content="https://i.imgur.com/WbQnbas.png" />
-      </Head>
 
       <div className="lg:pb-15 pb-10">
         <div className="bg-warm lg:py-15 py-10">
           <div className="container">
             <div className="flex  md:flex-row flex-col justify-between items-center gap-10">
               <div className="">
-                <h2 className="xl:text-[70px] lg:text-6xl md:text-5xl text-4xl font-bold leading-[117%]">
+                <h1 className="xl:text-[70px] lg:text-6xl md:text-5xl text-4xl font-bold leading-[117%]">
                   Contact Us
-                </h2>
+                </h1>
                 <ul className="lg:pt-5 pt-3 flex items-center lg:gap-5 gap-2">
                   <li>
                     <Link href="/" className="lg:text-[28px] text-xl font-bold">
@@ -102,10 +73,7 @@ const Contact = () => {
               <div className="relative">
                 <div className="absolute top-1/2 -translate-y-1/2 h-full flex flex-col justify-between">
                   <div className="mt-[68px] sm:w-full w-40 animate-up-down">
-                    <img
-                      src="/assets/images/contact/contact-2.png"
-                      alt="two-girls-img"
-                    />
+                    <Image src="/assets/images/contact/contact-2.png" alt="Two students studying together" width={241} height={241} />
                   </div>
                   <div className="bg-primary px-5 py-[18px] rounded-[10px] flex items-center gap-5 mb-7.5 animate-left-right">
                     <div>
@@ -122,7 +90,7 @@ const Contact = () => {
                   </div>
                 </div>
                 <div className="flex lg:justify-end justify-center">
-                  <img src="/assets/images/contact/contact-1.png" alt="img" />
+                  <Image src="/assets/images/contact/contact-1.png" alt="Contact the FindTute team" width={464} height={539} />
                 </div>
               </div>
               <div>

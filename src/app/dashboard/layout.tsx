@@ -11,13 +11,15 @@ interface User {
   role: string
 }
 
-export default function Layout({
-  children,
-}: Readonly<{
-  children: React.ReactNode
-}>) {
-  const userCookies = cookies().get('user')
-  const token = cookies().get('access_token')?.value
+export default async function Layout(
+  {
+    children,
+  }: Readonly<{
+    children: React.ReactNode
+  }>
+) {
+  const userCookies = (await cookies()).get('user')
+  const token = (await cookies()).get('access_token')?.value
   let user: User | null = null
 
   try {

@@ -98,11 +98,12 @@ const PaymentResult = async ({ transactionId }: { transactionId?: string }) => {
   )
 }
 
-const PaymentSuccess = ({
-  searchParams,
-}: {
-  searchParams: Record<string, string | string[] | undefined>
-}) => {
+const PaymentSuccess = async (
+  props: {
+    searchParams: Promise<Record<string, string | string[] | undefined>>
+  }
+) => {
+  const searchParams = await props.searchParams;
   // The redirect URL we send to Swich uses "customerTransactionid"; accept either casing,
   // and the first value if the parameter is repeated.
   const raw =

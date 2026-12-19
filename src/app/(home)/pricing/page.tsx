@@ -1,5 +1,4 @@
 import React from 'react'
-import Head from 'next/head'
 import { FaAngleRight } from 'react-icons/fa'
 import { FaLaptopCode, FaBookOpen, FaChalkboard, FaUsers } from 'react-icons/fa'
 import { FaInfoCircle } from 'react-icons/fa'
@@ -11,41 +10,15 @@ import { FaXmark } from 'react-icons/fa6'
 const Servicedetails = () => {
   return (
     <>
-      <Head>
-        <link rel="canonical" href="https://www.findtute.com/pricing" />
-        <title>Pricing | FindTute</title>
-        <meta
-          name="description"
-          content="Detailed information about our online teaching services and what we offer."
-        />
-        <meta
-          name="keywords"
-          content="Pricing, Online Teaching Services, Tutoring Information, Education Services"
-        />
-        <meta property="og:title" content="Pricing | Best Online Teachers" />
-        <meta
-          property="og:description"
-          content="Explore detailed information about the services we provide for online teaching and tutoring."
-        />
-        <meta property="og:image" content="https://i.imgur.com/WbQnbas.png" />
-        <meta property="og:url" content="https://findtute.com/pricing" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Pricing | Best Online Teachers" />
-        <meta
-          name="twitter:description"
-          content="Learn more about the specifics of our online teaching and tutoring services."
-        />
-        <meta name="twitter:image" content="https://i.imgur.com/WbQnbas.png" />
-      </Head>
 
       <div className="lg:pb-15 pb-10">
         <div className="bg-warm lg:py-15 py-10">
           <div className="container">
             <div className="flex  md:flex-row flex-col justify-between items-center gap-10">
               <div className="">
-                <h2 className="xl:text-[70px] lg:text-6xl md:text-5xl text-4xl font-bold leading-[117%]">
+                <h1 className="xl:text-[70px] lg:text-6xl md:text-5xl text-4xl font-bold leading-[117%]">
                   Pricing
-                </h2>
+                </h1>
                 <ul className="lg:pt-5 pt-3 flex items-center lg:gap-5 gap-2">
                   <li>
                     <Link href="/" className="lg:text-[28px] text-xl font-bold">

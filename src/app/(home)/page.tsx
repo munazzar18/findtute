@@ -1,7 +1,7 @@
 import React from 'react'
 import Counter from '../helper/Counter'
-import Head from 'next/head'
 import Link from 'next/link'
+import Image from 'next/image'
 import {
   FaArrowRight,
   FaBook,
@@ -19,51 +19,49 @@ import {
 } from 'react-icons/fa'
 import { FaEarthAsia, FaHandsHoldingCircle } from 'react-icons/fa6'
 import { BiNetworkChart } from 'react-icons/bi'
+import type { Metadata } from 'next'
+import { pageMetadata, SITE_URL } from '../lib/seo'
+
+export const metadata: Metadata = {
+  ...pageMetadata({
+    title: 'FindTute – Find Online & Home Tutors Near You',
+    description:
+      'FindTute connects students and parents with qualified tutors for online and in-person (home) tuition. Browse teachers by subject, grade and location, compare rates and start learning today.',
+    path: '/',
+  }),
+  // Absolute: the home page should not get the "| FindTute" suffix.
+  title: { absolute: 'FindTute – Find Online & Home Tutors Near You' },
+}
+
+// Structured data so search engines understand who we are (Organization) and the site (WebSite).
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': `${SITE_URL}/#organization`,
+      name: 'FindTute',
+      url: SITE_URL,
+      logo: `${SITE_URL}/logo_small.png`,
+      email: 'info@findtute.com',
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${SITE_URL}/#website`,
+      name: 'FindTute',
+      url: SITE_URL,
+      publisher: { '@id': `${SITE_URL}/#organization` },
+    },
+  ],
+}
 
 export default function page() {
   return (
     <>
-      <Head>
-        <link rel="canonical" href="https://www.findtute.com/" />
-        <script type="application/ld+json">
-          {`
-          {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.findtute.com/"
-          },
-          {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "Find Online Best Tutors",
-        "description": "Best Online Teachers for Personalized Learning,Affordable Online Teaching Platforms
-        Experienced Online Tutors for All Subjects,Top Online Tutors for High School Students,How to Find Qualified Online Teachers,Online Tutoring Services for Math and Science,Benefits of Online Teaching for Professionals,Online Tutors Available 24/7,Online Teaching for K-12 Students,Private Online Tutors for Exam Preparation,Online Tutors for College Students,Online Teaching for Corporate Training,Online Tutors for English Language Learners,Online Tutors for Kids,Online Tutors for Test Preparation"
-      },
-    `}
-        </script>
-
-        <meta
-          name="description"
-          content="Discover the best teachers and tutors online for personalized learning. Our platform connects you with expert online teaching professionals, offering flexible and interactive lessons. Start improving your skills with top online tutors today!"
-        />
-        <meta
-          property="og:title"
-          content="Find Expert Online Teachers and Tutors for Personalized Learning"
-        />
-        <meta
-          property="og:description"
-          content="Connect with expert online teachers and tutors for personalized learning. Our platform makes online teaching easy and accessible, with flexible options to suit your needs. Find the best tutors online today!"
-        />
-        <meta
-          property="og:image"
-          content="https://findtute.com/assets/images/blog/blog-details-1.png"
-        />
-      </Head>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
 
       <section className="bg-warm pt-[78px] lg:mb-15 mb-10 relative">
         <div className="container relative">
@@ -114,17 +112,17 @@ export default function page() {
             </p>
           </div>
           <div className="absolute left-2.5 lg:top-0 top-10 lg:max-w-full max-w-[200px] sm:block hidden animate-up-down">
-            <img src="/assets/images/banner/boy_img_1.png" alt="banner-img-1" />
+            <Image src="/assets/images/banner/boy_img_1.png" alt="Student learning with a FindTute tutor" width={250} height={356} priority />
             <span className="absolute -left-2.5 top-[9px] border-2 border-primary rounded-[125px] w-full h-full"></span>
           </div>
 
           <div className="absolute right-0 bottom-0 pb-[71px] lg:block hidden animate-up-down">
-            <img src="/assets/images/banner/boy_img_2.png" alt="banner-img-2" />
+            <Image src="/assets/images/banner/boy_img_2.png" alt="Student taking an online lesson" width={285} height={369} priority />
             <span className="absolute -left-2.5 top-[9px] border-2 border-secondary rounded-[125px] max-h-[369px] w-full h-full"></span>
           </div>
 
           <div className="lg:pt-[72px]">
-            <img src="/assets/images/banner/painting.png" alt="painting" />
+            <Image src="/assets/images/banner/painting.png" alt="" width={768} height={314} priority />
           </div>
         </div>
         <div className="lg:block hidden">
@@ -398,11 +396,7 @@ export default function page() {
           </div>
         </div>
         <div className="absolute top-15 right-11 z-[-1] lg:max-w-full max-w-36 md:block hidden animate-left-right">
-          <img
-            src="/assets/images/shapes/pencil-rocket.png"
-            alt="pencil"
-            className="w-full h-auto"
-          />
+          <Image src="/assets/images/shapes/pencil-rocket.png" alt="" width={341} height={247} className="w-full h-auto" />
         </div>
       </section>
 
@@ -569,11 +563,7 @@ export default function page() {
           </div>
         </div>
         <div className="absolute top-15 right-11 z-[-1] lg:max-w-full max-w-36 md:block hidden animate-left-right">
-          <img
-            src="/assets/images/shapes/pencil-rocket.png"
-            alt="pencil"
-            className="w-full h-auto"
-          />
+          <Image src="/assets/images/shapes/pencil-rocket.png" alt="" width={341} height={247} className="w-full h-auto" />
         </div>
 
         {/* blockquotes section */}
@@ -630,9 +620,9 @@ export default function page() {
 
       <section className="bg-gray-50">
         <div className="container mx-auto px-6">
-          <h1 className="text-4xl font-bold text-center mb-8 text-[#ED145B]">
+          <h2 className="text-4xl font-bold text-center mb-8 text-[#ED145B]">
             Explore the World of Online Tutoring
-          </h1>
+          </h2>
           <p className="text-lg text-center mb-12 text-gray-700">
             In today's digital age, online tutoring has become an increasingly
             popular option for those looking to work from home or earn extra

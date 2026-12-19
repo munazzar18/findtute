@@ -2,7 +2,7 @@ import React from 'react'
 import Sidebar from './Sidebar'
 import { IoFileTrayStacked, IoPeopleSharp } from 'react-icons/io5'
 import { FaAward, FaBookOpen, FaFileInvoiceDollar } from 'react-icons/fa'
-import { cookies } from 'next/headers'
+import { cookies } from 'next/headers';
 
 interface User {
   id: string
@@ -11,9 +11,9 @@ interface User {
   role: string
 }
 
-const AdminSidebar = () => {
-  const userCookies = cookies().get('user')
-  const token = cookies().get('access_token')?.value
+const AdminSidebar = async () => {
+  const userCookies = (await cookies()).get('user')
+  const token = (await cookies()).get('access_token')?.value
   let user: User | null = null
 
   try {

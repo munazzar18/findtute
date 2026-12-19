@@ -24,7 +24,7 @@ interface Rooms {
 }
 
 const OnlineSession = async () => {
-  const user = JSON.parse(cookies().get('user')?.value || '{}')
+  const user = JSON.parse((await cookies()).get('user')?.value || '{}')
   const rooms: Rooms[] = await getRooms()
 
   return (

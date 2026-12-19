@@ -1,6 +1,6 @@
 'use server'
 
-import { cookies } from "next/headers"
+import { cookies } from "next/headers";
 
 interface User {
     id: string
@@ -13,9 +13,9 @@ const url = process.env.NEXT_PUBLIC_API_URL as string
 
 // Read the caller's cookies per request. Reading them at module level would cache the
 // first visitor's token and user and reuse them for everyone else.
-const getAuth = () => {
-    const token = cookies().get('access_token')?.value
-    const userCookies = cookies().get('user')
+const getAuth = async () => {
+    const token = (await cookies()).get('access_token')?.value
+    const userCookies = (await cookies()).get('user')
     let user: User | null = null
     try {
         if (userCookies && userCookies.value) {
@@ -82,7 +82,7 @@ export const GetCity = async (countryCode: string, stateCode: string) => {
 }
 
 export const UploadProfileImageAction = async (formData: FormData) => {
-    const { token } = getAuth()
+    const { token } = await getAuth()
     try {
         const res = await fetch(`${url}user/upload`, {
             method: 'POST',
@@ -99,7 +99,7 @@ export const UploadProfileImageAction = async (formData: FormData) => {
 }
 
 export const GetProfileByIdAction = async () => {
-    const { token, user } = getAuth()
+    const { token, user } = await getAuth()
     const res = await fetch(`${url}user/id/${user?.id}`, {
         cache: 'no-cache',
         headers: {
@@ -113,7 +113,7 @@ export const GetProfileByIdAction = async () => {
 
 
 export const UpdateProfileAction = async (formData: FormData) => {
-    const { token, user } = getAuth()
+    const { token, user } = await getAuth()
     const first_name = formData.get('first_name')
     const last_name = formData.get('last_name')
     const cnic = formData.get('cnic')
@@ -145,7 +145,8 @@ export const UpdateProfileAction = async (formData: FormData) => {
 
         })
         const data = await res.json()
-        cookies().set('user', JSON.stringify({
+        const cookieStore = await cookies()
+        cookieStore.set('user', JSON.stringify({
             ...user,
             lattitude: data?.data.lattitude,
             longitude: data?.data.longitude,

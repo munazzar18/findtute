@@ -2,7 +2,8 @@ import EditGradeForm from '@/app/components/grades/EditGradeForm'
 import Link from 'next/link'
 import React from 'react'
 
-const EditGrade = ({ params }: { params: { id: string } }) => {
+const EditGrade = async (props: { params: Promise<{ id: string }> }) => {
+  const params = await props.params;
   const { id } = params
   return (
     <div>

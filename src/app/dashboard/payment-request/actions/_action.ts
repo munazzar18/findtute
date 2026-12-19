@@ -4,7 +4,7 @@ import { cookies } from 'next/headers'
 export const InquirePaymentStatus = async (transactionId: string) => {
 
     const url = process.env.NEXT_PUBLIC_API_URL as string
-    const token = cookies().get('access_token')?.value
+    const token = (await cookies()).get('access_token')?.value
     try {
         const res = await fetch(`${url}payment/inquire-transaction`, {
             method: 'POST',

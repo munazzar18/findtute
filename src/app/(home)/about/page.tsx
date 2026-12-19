@@ -1,5 +1,4 @@
 import React from 'react'
-import Head from 'next/head'
 import { NextSeo } from 'next-seo'
 import {
   FaStar,
@@ -12,46 +11,15 @@ import Link from 'next/link'
 const About = () => {
   return (
     <>
-      <Head>
-        <link rel="canonical" href="https://www.findtute.com/about" />
-        <title>About Our Company | Best Online Teachers</title>
-        <meta
-          name="description"
-          content="Learn about our company, offering top online teachers and tutors for personalized learning and professional development."
-        />
-        <meta
-          name="keywords"
-          content="Online Teachers, Online Teaching, Online Tutors, Tutors Online, Best Online Teachers for Personalized Learning, Affordable Online Teaching Platforms, Experienced Online Tutors, Top Online Tutors for High School Students"
-        />
-        <meta
-          property="og:title"
-          content="About Our Company | Best Online Teachers"
-        />
-        <meta
-          property="og:description"
-          content="Discover how our company connects you with experienced educators for enhanced learning experiences. Explore our top online teaching and tutoring services."
-        />
-        <meta property="og:url" content="https://findtute.com/about" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta
-          name="twitter:title"
-          content="About Our Company | Best Online Teachers"
-        />
-        <meta
-          name="twitter:description"
-          content="Learn about our company, offering top online teachers and tutors for personalized learning and professional development."
-        />
-        <meta name="twitter:image" content="https://i.imgur.com/WbQnbas.png" />
-      </Head>
 
       <div className="lg:pb-15 pb-10">
         <div className="bg-warm lg:py-15 py-10">
           <div className="container">
             <div className="flex  md:flex-row flex-col justify-between items-center gap-10">
               <div className="">
-                <h2 className="xl:text-[70px] lg:text-6xl md:text-5xl text-4xl font-bold leading-[117%]">
+                <h1 className="xl:text-[70px] lg:text-6xl md:text-5xl text-4xl font-bold leading-[117%]">
                   About Us
-                </h2>
+                </h1>
                 <ul className="lg:pt-5 pt-3 flex items-center lg:gap-5 gap-2">
                   <li>
                     <Link href="/" className="lg:text-[28px] text-xl font-bold">

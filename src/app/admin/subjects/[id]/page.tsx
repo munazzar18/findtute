@@ -2,7 +2,8 @@ import EditSubjectForm from '@/app/components/subjects/EditSubjectForm'
 import Link from 'next/link'
 import React from 'react'
 
-const EditSubject = ({ params }: { params: { id: string } }) => {
+const EditSubject = async (props: { params: Promise<{ id: string }> }) => {
+  const params = await props.params;
   const { id } = params
   return (
     <div>

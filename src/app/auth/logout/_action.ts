@@ -5,7 +5,7 @@ import { redirect } from 'next/navigation'
 
 const logoutAction = async () => {
 
-    const cookieStore = cookies()
+    const cookieStore = await cookies()
     cookieStore.delete('access_token')
     cookieStore.delete('user')
     revalidatePath('/auth/login')

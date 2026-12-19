@@ -1,26 +1,11 @@
 import React from 'react';
 import { FaQuestionCircle, FaUserGraduate, FaChalkboardTeacher, FaBook, FaClock, FaLaptop, FaGraduationCap, FaDollarSign, FaGlobe } from 'react-icons/fa';
-import Head from 'next/head';
 
 
 const Faqs = () => {
   return (
     <>
 
-<Head>
-        <link rel="canonical" href="https://www.findtute.com/faqs" />
-        <title>FAQs | Best Online Teachers</title>
-        <meta name="description" content="Find answers to frequently asked questions about our online teaching services." />
-        <meta name="keywords" content="FAQs, Online Teaching Questions, Tutor Support, Education Help" />
-        <meta property="og:title" content="FAQs | Best Online Teachers" />
-        <meta property="og:description" content="Get answers to common questions about our online teaching services." />
-        <meta property="og:image" content="https://i.imgur.com/WbQnbas.png" />
-        <meta property="og:url" content="https://findtute.com/faqs" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="FAQs | Best Online Teachers" />
-        <meta name="twitter:description" content="Find answers to your questions about online teaching and tutoring." />
-        <meta name="twitter:image" content="https://i.imgur.com/WbQnbas.png" />
-      </Head>
 
 
      <div className="lg:pb-15 pb-10">
@@ -28,7 +13,7 @@ const Faqs = () => {
             <div className="container">
                 <div className="flex  md:flex-row flex-col justify-between items-center gap-10">
                     <div className="">
-                        <h2 className="xl:text-[70px] lg:text-6xl md:text-5xl text-4xl font-bold leading-[117%]">Faq's</h2>
+                        <h1 className="xl:text-[70px] lg:text-6xl md:text-5xl text-4xl font-bold leading-[117%]">Faq's</h1>
                         <ul className="lg:pt-5 pt-3 flex items-center lg:gap-5 gap-2">
                             <li><a href="#" className="lg:text-[28px] text-xl font-bold">Home</a></li>
                             <li><i className="fa-solid fa-angle-right"></i></li>

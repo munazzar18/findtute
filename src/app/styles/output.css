@@ -1968,12 +1968,7 @@ p {
   background-color: var(--warm);
 }
 
-.bg-\[linear-gradient\(180deg\2c
-  _\#FFF0E5_0\%\2c
-  _rgba\(255\2c
-  _240\2c
-  _229\2c
-  _0\.00\)_100\%\)\] {
+.bg-\[linear-gradient\(180deg\2c _\#FFF0E5_0\%\2c _rgba\(255\2c _240\2c _229\2c _0\.00\)_100\%\)\] {
   background-image: linear-gradient(
     180deg,
     #fff0e5 0%,
@@ -1981,12 +1976,7 @@ p {
   );
 }
 
-.bg-\[linear-gradient\(180deg\2c
-  _rgba\(238\2c
-  255\2c
-  200\2c
-  0\.00\)_0\%\2c
-  _\#E9FFB6_100\%\)\] {
+.bg-\[linear-gradient\(180deg\2c _rgba\(238\2c 255\2c 200\2c 0\.00\)_0\%\2c _\#E9FFB6_100\%\)\] {
   background-image: linear-gradient(
     180deg,
     rgba(238, 255, 200, 0) 0%,
@@ -1994,15 +1984,7 @@ p {
   );
 }
 
-.bg-\[linear-gradient\(180deg\2c
-  _rgba\(255\2c
-  255\2c
-  255\2c
-  0\.00\)_0\%\2c
-  _\#FFF_50\%_rgba\(255\2c
-  255\2c
-  255\2c
-  0\.00\)_100\%\)\] {
+.bg-\[linear-gradient\(180deg\2c _rgba\(255\2c 255\2c 255\2c 0\.00\)_0\%\2c _\#FFF_50\%_rgba\(255\2c 255\2c 255\2c 0\.00\)_100\%\)\] {
   background-image: linear-gradient(
     180deg,
     rgba(255, 255, 255, 0) 0%,
@@ -2890,12 +2872,7 @@ p {
   background-color: transparent;
 }
 
-.after\:bg-\[linear-gradient\(180deg\2c
-  _rgba\(247\2c
-  148\2c
-  30\2c
-  0\.00\)_0\%\2c
-  _\#F7941E_196\.39\%\)\]::after {
+.after\:bg-\[linear-gradient\(180deg\2c _rgba\(247\2c 148\2c 30\2c 0\.00\)_0\%\2c _\#F7941E_196\.39\%\)\]::after {
   content: var(--tw-content);
   background-image: linear-gradient(
     180deg,
@@ -2904,12 +2881,7 @@ p {
   );
 }
 
-.after\:bg-\[linear-gradient\(180deg\2c
-  _rgba\(255\2c
-  255\2c
-  255\2c
-  0\.00\)_0\%\2c
-  _\#FFF_100\%\)\]::after {
+.after\:bg-\[linear-gradient\(180deg\2c _rgba\(255\2c 255\2c 255\2c 0\.00\)_0\%\2c _\#FFF_100\%\)\]::after {
   content: var(--tw-content);
   background-image: linear-gradient(
     180deg,

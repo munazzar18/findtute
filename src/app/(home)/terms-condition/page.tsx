@@ -1,49 +1,16 @@
 import React from 'react'
-import Head from 'next/head'
 import Link from 'next/link'
 
 const TermsConditions = () => {
   return (
     <>
-      <Head>
-        <link rel="canonical" href="https://www.findtute.com/terms-condition" />
-        <title>Terms and Conditions | Best Online Teachers</title>
-        <meta
-          name="description"
-          content="Read our terms and conditions for using our online teaching and tutoring services."
-        />
-        <meta
-          name="keywords"
-          content="Terms and Conditions, Online Teaching Terms, Tutor Terms, Education Terms"
-        />
-        <meta
-          property="og:title"
-          content="Terms and Conditions | Best Online Teachers"
-        />
-        <meta
-          property="og:description"
-          content="Understand the terms and conditions for using our online teaching and tutoring services."
-        />
-        <meta property="og:image" content="https://i.imgur.com/WbQnbas.png" />
-        <meta property="og:url" content="https://findtute.com/term-condition" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta
-          name="twitter:title"
-          content="Terms and Conditions | Best Online Teachers"
-        />
-        <meta
-          name="twitter:description"
-          content="Review the terms and conditions for accessing our online teaching services."
-        />
-        <meta name="twitter:image" content="https://i.imgur.com/WbQnbas.png" />
-      </Head>
       <div className="card shadow-xl px-4 sm:px-8 lg:px-16 xl:px-32">
         <div className="card-body">
           <div className="flex flex-col items-center justify-center w-full mb-6">
             <h1 className="text-4xl font-bold">Terms and Conditions</h1>
           </div>
           <div className="mb-10">
-            <h1 className="text-3xl font-bold text-[#f7941e] mb-2">Overview</h1>
+            <h2 className="text-3xl font-bold text-[#f7941e] mb-2">Overview</h2>
             <p className="text-lg">
               The findtute.com World Wide Web site (site), the services provided
               in connection therewith (the Services) and any other related site
@@ -90,7 +57,7 @@ const TermsConditions = () => {
             </p>
           </div>
           <div className="mb-4">
-            <h1 className="text-3xl font-bold text-[#f7941e] mb-2">Services</h1>
+            <h2 className="text-3xl font-bold text-[#f7941e] mb-2">Services</h2>
             <p className="text-lg">
               Through our Services and site we enable users to connect with
               tutors ('Tutors') who provide offline and live, one-to-one
@@ -116,9 +83,9 @@ const TermsConditions = () => {
             </p>
           </div>
           <div className="mb-4">
-            <h1 className="text-3xl font-bold text-[#f7941e] mb-2">
+            <h2 className="text-3xl font-bold text-[#f7941e] mb-2">
               Ethical Use Policy
-            </h1>
+            </h2>
             <p className="text-lg mb-4">
               At findtute.com, we are unwavering in our commitment to academic
               integrity while facilitating learning. We strictly prohibit the
@@ -155,9 +122,9 @@ const TermsConditions = () => {
           </div>
 
           <div className="mb-4">
-            <h1 className="text-3xl font-bold text-[#f7941e] mb-2">
+            <h2 className="text-3xl font-bold text-[#f7941e] mb-2">
               Registration
-            </h1>
+            </h2>
             <p className="text-lg mb-2">
               To use the Services, you will need to register on the site, pay
               any applicable fees for the Services. When you register, the
@@ -243,9 +210,9 @@ const TermsConditions = () => {
           </div>
 
           <div className="mb-4">
-            <h1 className="text-3xl font-bold text-[#f7941e] mb-2">
+            <h2 className="text-3xl font-bold text-[#f7941e] mb-2">
               Copyright
-            </h1>
+            </h2>
             <p className="text-lg mb-2">
               You acknowledge that the technology underlying the Services, and
               all other software, designs, materials, information,
@@ -279,9 +246,9 @@ const TermsConditions = () => {
           </div>
 
           <div className="mb-4">
-            <h1 className="text-3xl font-bold text-[#f7941e] mb-2">
+            <h2 className="text-3xl font-bold text-[#f7941e] mb-2">
               Confidential Information
-            </h1>
+            </h2>
             <p className="text-lg mb-2">
               As a Tutor, you agree to safeguard the Company Content and the
               Services (collectively, Proprietary Information) and to prevent
@@ -322,9 +289,9 @@ const TermsConditions = () => {
           </div>
 
           <div className="mb-4">
-            <h1 className="text-3xl font-bold text-[#f7941e] mb-2">
+            <h2 className="text-3xl font-bold text-[#f7941e] mb-2">
               Conduct, Fraud, and Consequences of Fraud
-            </h1>
+            </h2>
             <p className="text-lg mb-2">
               You may only access the site and use the Company Content and the
               Services for lawful purposes. You are solely responsible for the
@@ -385,9 +352,9 @@ const TermsConditions = () => {
           </div>
 
           <div className="mb-4">
-            <h1 className="text-3xl font-bold text-[#f7941e] mb-2">
+            <h2 className="text-3xl font-bold text-[#f7941e] mb-2">
               Disclaimer of Warranty; Limitations
-            </h1>
+            </h2>
             <p className="text-lg mb-2">
               THE COMPANY CONTENT, THE SITE, THE SERVICES AND EACH PORTION
               THEREOF ARE PROVIDED "AS IS" WITHOUT WARRANTIES OF ANY KIND EITHER
@@ -425,9 +392,9 @@ const TermsConditions = () => {
           </div>
 
           <div className="mb-4">
-            <h1 className="text-3xl font-bold text-[#f7941e] mb-2">
+            <h2 className="text-3xl font-bold text-[#f7941e] mb-2">
               Indemnification
-            </h1>
+            </h2>
             <p className="text-lg mb-2">
               You agree to indemnify, defend and hold harmless us, and our
               affiliates, officers, directors, agents, partners, employees,
@@ -449,9 +416,9 @@ const TermsConditions = () => {
           </div>
 
           <div className="mb-4">
-            <h1 className="text-3xl font-bold text-[#f7941e] mb-2">
+            <h2 className="text-3xl font-bold text-[#f7941e] mb-2">
               Copyrights
-            </h1>
+            </h2>
             <p className="text-lg mb-2">
               We respect the intellectual property of others, and we ask our
               users to do the same. If you believe that your work has been
@@ -502,9 +469,9 @@ const TermsConditions = () => {
           </div>
 
           <div className="mb-4">
-            <h1 className="text-3xl font-bold text-[#f7941e] mb-2">
+            <h2 className="text-3xl font-bold text-[#f7941e] mb-2">
               Payment and Billing
-            </h1>
+            </h2>
 
             <p className="text-lg mb-2">
               <ul className="mx-5">
@@ -534,9 +501,9 @@ const TermsConditions = () => {
           </div>
 
           <div className="mb-4">
-            <h1 className="text-3xl font-bold text-[#f7941e] mb-2">
+            <h2 className="text-3xl font-bold text-[#f7941e] mb-2">
               Cancellation
-            </h1>
+            </h2>
 
             <p className="text-lg mb-2">
               <ul className="mx-5">
@@ -559,9 +526,9 @@ const TermsConditions = () => {
           </div>
 
           <div className="mb-4">
-            <h1 className="text-3xl font-bold text-[#f7941e] mb-2">
+            <h2 className="text-3xl font-bold text-[#f7941e] mb-2">
               Refund Policy
-            </h1>
+            </h2>
 
             <p className="text-lg mb-2">
               <ul className="mx-5">
@@ -583,9 +550,9 @@ const TermsConditions = () => {
           </div>
 
           <div className="mb-4">
-            <h1 className="text-3xl font-bold text-[#f7941e] mb-2">
+            <h2 className="text-3xl font-bold text-[#f7941e] mb-2">
               Satisfaction Guarantee
-            </h1>
+            </h2>
 
             <p className="text-lg mb-2">
               While we hope that you will be completely satisfied with our

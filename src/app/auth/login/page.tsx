@@ -1,9 +1,7 @@
-'use server'
 import LoginForm from '@/app/components/LoginForm'
 import { cookies } from 'next/headers'
 import Image from 'next/image'
 import Link from 'next/link'
-import Head from 'next/head'
 
 interface Response {
   error: string
@@ -32,7 +30,7 @@ const Login = () => {
     const email = formData.email
     const password = formData.password
     const url = process.env.NEXT_PUBLIC_API_URL as string
-    const saveCookes = cookies()
+    const saveCookes = await cookies()
     let customError = ''
 
     const res = await fetch(`${url}auth/login`, {
@@ -67,27 +65,6 @@ const Login = () => {
 
   return (
     <>
-      <Head>
-        <link rel="canonical" href="https://www.findtute.com/login" />
-        <title>Login - Online Teaching Platform</title>
-        <meta
-          name="description"
-          content="Login to access online teaching resources, connect with online tutors, and manage your online classes."
-        />
-        <meta
-          name="keywords"
-          content="online teacher, online tutor, online teaching, online classes"
-        />
-        <meta property="og:title" content="Login - Online Teaching Platform" />
-        <meta
-          property="og:description"
-          content="Login to access online teaching resources, connect with online tutors, and manage your online classes."
-        />
-        <meta property="og:image" content="/assets/images/shapes/shap.png" />
-        <meta property="og:url" content="https://www.findtute.com/auth/login" />
-        <meta name="robots" content="noindex, nofollow" />{' '}
-        {/* Optional: Prevent indexing if this is a login page */}
-      </Head>
       <section className="bg-warm relative min-h-screen w-full">
         <div className="flex w-full items-center justify-center">
           <Link

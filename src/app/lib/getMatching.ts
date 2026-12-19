@@ -14,7 +14,7 @@ export const getMatchingUsers = async (
     rating?: number,
     location?: Location
 ) => {
-    const token = cookies().get('access_token')?.value
+    const token = (await cookies()).get('access_token')?.value
 
     try {
         const params = new URLSearchParams();
@@ -77,7 +77,7 @@ export const getMatchingUsers = async (
 
 
 export const getMatchingTutors = async (page: number) => {
-    const token = cookies().get('access_token')?.value
+    const token = (await cookies()).get('access_token')?.value
     try {
         const res = await fetch(`${url}application/all-applications?page=${page}`, {
             cache: 'no-store',
@@ -107,7 +107,7 @@ export const getMatchingTutors = async (page: number) => {
 }
 
 export const getMyAcceptedApplication = async () => {
-    const token = cookies().get('access_token')?.value
+    const token = (await cookies()).get('access_token')?.value
     try {
         const res = await fetch(`${url}accepted-application/my-applications`, {
             cache: 'no-store',
@@ -129,7 +129,7 @@ export const getMyAcceptedApplication = async () => {
 }
 
 export const findStudents = async (page: number) => {
-    const token = cookies().get('access_token')?.value
+    const token = (await cookies()).get('access_token')?.value
     try {
         const res = await fetch(`${url}user/browse?page=${page}`, {
             cache: 'no-store',

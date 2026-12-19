@@ -45,7 +45,8 @@ interface userData {
   }
 }
 
-const Users = async ({ searchParams }: { searchParams: { page: string } }) => {
+const Users = async (props: { searchParams: Promise<{ page: string }> }) => {
+  const searchParams = await props.searchParams;
   const page = searchParams?.page
   const users: userData = await getAllUsers(+page)
   return (

@@ -56,11 +56,12 @@ interface Experience {
   present: boolean
 }
 
-const SingleUserForAdminPage = async ({
-  params,
-}: {
-  params: { id: string }
-}) => {
+const SingleUserForAdminPage = async (
+  props: {
+    params: Promise<{ id: string }>
+  }
+) => {
+  const params = await props.params;
   const { id } = params
 
   const user: userData = await getOneUserForAdmin(id)

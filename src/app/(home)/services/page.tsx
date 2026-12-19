@@ -1,52 +1,19 @@
 import React from 'react'
-import Head from 'next/head'
 import Link from 'next/link'
 import { FaAngleRight } from 'react-icons/fa'
 
 const Services = () => {
   return (
     <>
-      <Head>
-        <link rel="canonical" href="https://www.findtute.com/services" />
-        <title>Our Services | FindTute</title>
-        <meta
-          name="description"
-          content="Discover the range of online teaching and tutoring services we offer to help you achieve your learning goals."
-        />
-        <meta
-          name="keywords"
-          content="Online Services, Tutoring Services, Teaching Services, Education Solutions"
-        />
-        <meta
-          property="og:title"
-          content="Our Services | Best Online Teachers"
-        />
-        <meta
-          property="og:description"
-          content="Explore our various online teaching and tutoring services tailored to meet your educational needs."
-        />
-        <meta property="og:image" content="https://i.imgur.com/WbQnbas.png" />
-        <meta property="og:url" content="https://findtute.com/service" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta
-          name="twitter:title"
-          content="Our Services | Best Online Teachers"
-        />
-        <meta
-          name="twitter:description"
-          content="Learn about the services we provide to support your educational journey."
-        />
-        <meta name="twitter:image" content="https://i.imgur.com/WbQnbas.png" />
-      </Head>
 
       <div className="lg:pb-15 pb-10">
         <div className="bg-warm lg:py-15 py-10">
           <div className="container">
             <div className="flex  md:flex-row flex-col justify-between items-center gap-10">
               <div className="">
-                <h2 className="xl:text-[70px] lg:text-6xl md:text-5xl text-4xl font-bold leading-[117%]">
+                <h1 className="xl:text-[70px] lg:text-6xl md:text-5xl text-4xl font-bold leading-[117%]">
                   Services
-                </h2>
+                </h1>
                 <ul className="lg:pt-5 pt-3 flex items-center lg:gap-5 gap-2">
                   <li>
                     <Link href="/" className="lg:text-[28px] text-xl font-bold">

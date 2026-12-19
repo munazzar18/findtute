@@ -20,16 +20,17 @@ interface Messages {
   }
 }
 
-const MessageWithUser = async ({
-  params,
-  searchParams,
-}: {
-  params: { chatId: string }
-  searchParams: { applicationId: string; roomId: string }
-}) => {
-  const token = cookies().get('access_token')?.value
+const MessageWithUser = async (
+  props: {
+    params: Promise<{ chatId: string }>
+    searchParams: Promise<{ applicationId: string; roomId: string }>
+  }
+) => {
+  const searchParams = await props.searchParams;
+  const params = await props.params;
+  const token = (await cookies()).get('access_token')?.value
 
-  const user = JSON.parse(cookies().get('user')?.value || '{}')
+  const user = JSON.parse((await cookies()).get('user')?.value || '{}')
 
   const { chatId } = params
 

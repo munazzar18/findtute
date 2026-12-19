@@ -9,7 +9,7 @@ interface User {
 }
 
 const Application = async () => {
-  const userCookies = cookies().get('user')
+  const userCookies = (await cookies()).get('user')
   if (!userCookies) return
 
   const user: User = JSON.parse(userCookies.value)

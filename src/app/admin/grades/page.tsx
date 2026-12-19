@@ -21,7 +21,8 @@ interface Grade {
   }
 }
 
-const Grades = async ({ searchParams }: { searchParams: { page: string } }) => {
+const Grades = async (props: { searchParams: Promise<{ page: string }> }) => {
+  const searchParams = await props.searchParams;
   const page = searchParams?.page
   const allGrades: Grade = await getGrades(+page)
   return (
@@ -91,7 +92,7 @@ const Grades = async ({ searchParams }: { searchParams: { page: string } }) => {
         <GradePagination pageData={allGrades.pageData} />
       </div>
     </div>
-  )
+  );
 }
 
 export default Grades

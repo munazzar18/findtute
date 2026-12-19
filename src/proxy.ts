@@ -24,13 +24,14 @@ const unprotectedRoutes = [
     '/services',
     '/pricing',
     '/how-it-works',
+    '/faqs', // was missing: crawlers and visitors were redirected to login
     '/privacy-policy',
     '/terms-condition',
 ].map(normalizePath);
 
 const adminRoutes = ['/admin', '/admin/dashboard'].map(normalizePath);
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
     const token = request.cookies.get('access_token')?.value;
     const getUser = request.cookies.get('user')?.value;
     const user: User | null = getUser ? JSON.parse(getUser) : null;

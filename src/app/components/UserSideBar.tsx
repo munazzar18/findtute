@@ -1,4 +1,4 @@
-import { cookies } from 'next/headers'
+import { cookies } from 'next/headers';
 import React, { use } from 'react'
 import {
   IoChatbubbles,
@@ -17,9 +17,9 @@ interface User {
   role: string
 }
 
-const UserSideBar = () => {
-  const userCookies = cookies().get('user')
-  const token = cookies().get('access_token')?.value
+const UserSideBar = async () => {
+  const userCookies = (await cookies()).get('user')
+  const token = (await cookies()).get('access_token')?.value
   let user: User | null = null
 
   try {

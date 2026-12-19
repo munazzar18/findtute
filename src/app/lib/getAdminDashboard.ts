@@ -1,7 +1,7 @@
 import { cookies } from "next/headers";
 
 export const GetAdminDashboard = async () => {
-    const token = cookies().get('access_token')?.value
+    const token = (await cookies()).get('access_token')?.value
     const url = process.env.NEXT_PUBLIC_API_URL as string
 
     try {

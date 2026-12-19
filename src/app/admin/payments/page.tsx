@@ -27,11 +27,12 @@ interface Payments {
   }
 }
 
-const Payments = async ({
-  searchParams,
-}: {
-  searchParams: { page: string }
-}) => {
+const Payments = async (
+  props: {
+    searchParams: Promise<{ page: string }>
+  }
+) => {
+  const searchParams = await props.searchParams;
   const page = searchParams?.page
   const allPayments: Payments = await getAdminPayments(+page)
 

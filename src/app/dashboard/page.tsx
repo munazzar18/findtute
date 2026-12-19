@@ -1,9 +1,9 @@
 import Link from 'next/link'
-import { cookies } from 'next/headers'
+import { cookies } from 'next/headers';
 import UserStatus from '@/utils/userStatus'
 
-const Dashboard = () => {
-  const token = cookies().get('access_token')?.value
+const Dashboard = async () => {
+  const token = (await cookies()).get('access_token')?.value
 
   if (!token) return
 

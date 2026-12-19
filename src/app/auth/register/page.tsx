@@ -1,9 +1,7 @@
-'use server'
 import RegisterForm from '@/app/components/RegisterForm'
 import Image from 'next/image'
 import Link from 'next/link'
 import { cookies } from 'next/headers'
-import Head from 'next/head'
 
 interface Response {
   error: string
@@ -34,7 +32,7 @@ const Register = () => {
     const password = formData.password
     const roles = formData.roles
     const privacy_terms_conditions = formData.privacy_terms_conditions
-    const saveCookes = cookies()
+    const saveCookes = await cookies()
     const url = process.env.NEXT_PUBLIC_API_URL as string
 
     const res = await fetch(`${url}auth/register`, {
@@ -91,32 +89,6 @@ const Register = () => {
 
   return (
     <>
-      <Head>
-        <link rel="canonical" href="https://www.findtute.com/register" />
-        <title>Register - Online Teaching Platform</title>
-        <meta
-          name="description"
-          content="Register to become an online teacher or tutor, join online classes, and access educational resources."
-        />
-        <meta
-          name="keywords"
-          content="online teacher, online tutor, online teaching, online classes"
-        />
-        <meta
-          property="og:title"
-          content="Register - Online Teaching Platform"
-        />
-        <meta
-          property="og:description"
-          content="Register to become an online teacher or tutor, join online classes, and access educational resources."
-        />
-        <meta property="og:image" content="/path/to/your-image.jpg" />
-        <meta
-          property="og:url"
-          content="https://www.yoursite.com/register"
-        />{' '}
-        {/* Optional: Prevent indexing if this is a login page */}
-      </Head>
 
       <section className="bg-warm relative min-h-screen w-full">
         <div className="flex w-full items-center justify-center">

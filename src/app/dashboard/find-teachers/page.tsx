@@ -93,19 +93,20 @@ interface AcceptedApplication {
   ]
 }
 
-const FindTeachersPage = async ({
-  searchParams,
-}: {
-  searchParams: {
-    page?: string
-    subject?: string
-    preference?: string
-    grade?: string
-    rating?: string
-    location?: string
+const FindTeachersPage = async (
+  props: {
+    searchParams: Promise<{
+      page?: string
+      subject?: string
+      preference?: string
+      grade?: string
+      rating?: string
+      location?: string
+    }>
   }
-}) => {
-  const authUser = JSON.parse(cookies().get('user')?.value || '{}')
+) => {
+  const searchParams = await props.searchParams;
+  const authUser = JSON.parse((await cookies()).get('user')?.value || '{}')
 
   const userLat = authUser.lattitude
   const userLon = authUser.longitude

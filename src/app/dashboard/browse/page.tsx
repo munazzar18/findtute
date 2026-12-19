@@ -68,14 +68,15 @@ interface Browse {
   }
 }
 
-const Browse = async ({
-  searchParams,
-}: {
-  searchParams: {
-    page?: string
+const Browse = async (
+  props: {
+    searchParams: Promise<{
+      page?: string
+    }>
   }
-}) => {
-  const authUser = JSON.parse(cookies().get('user')?.value || '{}')
+) => {
+  const searchParams = await props.searchParams;
+  const authUser = JSON.parse((await cookies()).get('user')?.value || '{}')
   const currentPage = searchParams.page ? parseInt(searchParams.page) : 1
   const applications: Browse = await findStudents(currentPage)
 

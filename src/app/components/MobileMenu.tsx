@@ -11,21 +11,11 @@ import {
 import { FaMapMarkedAlt, FaPhoneAlt, FaRegEnvelope } from 'react-icons/fa'
 import LogoutButton from './LogoutButton'
 import React from 'react'
+import { useSession } from '@/utils/useSession'
 
-interface User {
-  id: string
-  username: string
-  email: string
-  role: string
-}
-
-const MobileMenu = ({
-  userData,
-  tokenData,
-}: {
-  userData: User | null
-  tokenData: string | undefined
-}) => {
+// Reads the session itself: the access token is no longer passed into this client component.
+const MobileMenu = () => {
+  const userData = useSession()
   const [switchNav, setSwitchNav] = useState(false)
 
   const handleSwitchNav = () => {
@@ -53,7 +43,7 @@ const MobileMenu = ({
             </div>
           </div>
 
-          {userData && tokenData ? (
+          {userData ? (
             <ul className=" mt-6">
               <li className="leading-[164%] relative w-full dropdown">
                 <Link

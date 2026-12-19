@@ -18,7 +18,8 @@ interface Response {
   }
 }
 
-const VerifyOtp = ({ params }: { params: { slug: string } }) => {
+const VerifyOtp = async (props: { params: Promise<{ slug: string }> }) => {
+  const params = await props.params;
   const email = params.slug
   const decodedEmail = decodeURIComponent(email)
 
@@ -30,7 +31,7 @@ const VerifyOtp = ({ params }: { params: { slug: string } }) => {
 
     const email = formData.email
     const otp = formData.otp
-    const saveCookes = cookies()
+    const saveCookes = await cookies()
     const url = process.env.NEXT_PUBLIC_API_URL as string
 
     const res = await fetch(`${url}auth/verify-otp`, {

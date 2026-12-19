@@ -3,7 +3,7 @@ import { cookies } from "next/headers"
 
 export const getRooms = async () => {
     const url = process.env.NEXT_PUBLIC_API_URL as string
-    const token = cookies().get('access_token')?.value
+    const token = (await cookies()).get('access_token')?.value
 
     try {
         const response = await fetch(`${url}chat/rooms`, {

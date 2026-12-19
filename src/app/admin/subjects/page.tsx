@@ -21,11 +21,12 @@ interface Subjects {
   }
 }
 
-const Subjects = async ({
-  searchParams,
-}: {
-  searchParams: { page: number }
-}) => {
+const Subjects = async (
+  props: {
+    searchParams: Promise<{ page: number }>
+  }
+) => {
+  const searchParams = await props.searchParams;
   const page = searchParams?.page
   const allSubjects: Subjects = await getSubjects(page)
   return (
@@ -95,7 +96,7 @@ const Subjects = async ({
         <SubjectPagination pageData={allSubjects.pageData} />
       </div>
     </div>
-  )
+  );
 }
 
 export default Subjects
