@@ -44,5 +44,8 @@
       "react": "$react",
       "react-dom": "$react-dom"
     }
+  },
+  "engines": {
+    "node": "26.x"
   }
 }
